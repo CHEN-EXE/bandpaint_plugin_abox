@@ -1,0 +1,17 @@
+{
+  "name": "腕上画板同步助手",
+  "icon": "icon.png",
+  "version": "1.1.4",
+  "description": "腕上画板轨迹渲染导出、图片压缩转PNG与图片管理，通过同步器连接实时接收手环导出数据",
+  "author": "qyhOH",
+  "website": "https://space.bilibili.com/NaOH0",
+  "entry": "plugin.wasm",
+  "wasi_version": 3,
+  "api_level": 4,
+  "permissions": [
+    "device",
+    "interconnect",
+    "register_interconnect_recv"
+  ],
+  "additional_files": []
+}
